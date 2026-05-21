@@ -1,0 +1,61 @@
+{
+  "app": {
+    "title": "Medical Adventure Map",
+    "loading": "Loading adventure map...",
+    "error": "Something went wrong..."
+  },
+  "map": {
+    "start": "Start",
+    "current": "Current Position",
+    "completed": "Completed",
+    "waiting": "Waiting",
+    "arriving": "Almost There",
+    "departed": "Departed"
+  },
+  "wait": {
+    "position": "Queue Number",
+    "ahead": "Ahead",
+    "people": "people",
+    "estimated": "Estimated Wait",
+    "minutes": "minutes",
+    "noWait": "No wait",
+    "refreshing": "Refreshing..."
+  },
+  "checkin": {
+    "button": "Check In",
+    "success": "Check-in successful!",
+    "failed": "Check-in failed, please try again",
+    "alreadyCheckedIn": "You have already checked in"
+  },
+  "checkout": {
+    "button": "Check Out",
+    "success": "Check-out successful!",
+    "failed": "Check-out failed, please try again"
+  },
+  "story": {
+    "departing": "You embark on a medical adventure, unknowns await ahead...",
+    "waiting": "You rest in the waiting area, studying the adventure map...",
+    "almostThere": "Almost there! Check the map!",
+    "arrived": "You have arrived, your adventure is about to begin!",
+    "completed": "Congratulations! This medical adventure is complete!"
+  },
+  "notification": {
+    "subscribe": "Subscribe Reminder",
+    "subscribed": "Subscribed, you will be reminded when it's almost your turn",
+    "unsubscribe": "Unsubscribe",
+    "unsubscribed": "Unsubscribed",
+    "reminder": "Almost there! Please be ready",
+    "notSupported": "Your browser does not support notifications"
+  },
+  "theme": {
+    "dark": "Dark Theme",
+    "light": "Light Theme",
+    "kids": "Kids Theme"
+  },
+  "language": {
+    "switch": "Switch Language",
+    "zhCN": "Simplified Chinese",
+    "zhTW": "Traditional Chinese",
+    "en": "English"
+  }
+}

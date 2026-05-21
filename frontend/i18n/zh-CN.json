@@ -1,0 +1,61 @@
+{
+  "app": {
+    "title": "就医冒险地图",
+    "loading": "正在加载冒险地图...",
+    "error": "遇到了一点麻烦..."
+  },
+  "map": {
+    "start": "起点",
+    "current": "当前位置",
+    "completed": "已完成",
+    "waiting": "等待中",
+    "arriving": "即将到达",
+    "departed": "已出发"
+  },
+  "wait": {
+    "position": "当前排队号",
+    "ahead": "前方等待",
+    "people": "人",
+    "estimated": "预计等待",
+    "minutes": "分钟",
+    "noWait": "无需等待",
+    "refreshing": "刷新中..."
+  },
+  "checkin": {
+    "button": "签到",
+    "success": "签到成功！",
+    "failed": "签到失败，请重试",
+    "alreadyCheckedIn": "您已签到"
+  },
+  "checkout": {
+    "button": "签退",
+    "success": "签退成功！就医愉快！",
+    "failed": "签退失败，请重试"
+  },
+  "story": {
+    "departing": "你踏上了就医的冒险之旅，前方有未知等待着你...",
+    "waiting": "你在等待区休整，仔细研究着冒险地图...",
+    "almostThere": "前方即将到达，注意查看地图！",
+    "arrived": "你已到达目的地，冒险即将开始！",
+    "completed": "恭喜！本次就医冒险已完成！"
+  },
+  "notification": {
+    "subscribe": "订阅提醒",
+    "subscribed": "已订阅，即将就医时提醒您",
+    "unsubscribe": "取消订阅",
+    "unsubscribed": "已取消订阅",
+    "reminder": "即将到达！请准备就绪",
+    "notSupported": "您的浏览器不支持通知提醒"
+  },
+  "theme": {
+    "dark": "深色主题",
+    "light": "浅色主题",
+    "kids": "儿童主题"
+  },
+  "language": {
+    "switch": "切换语言",
+    "zhCN": "简体中文",
+    "zhTW": "繁体中文",
+    "en": "English"
+  }
+}

@@ -1,0 +1,334 @@
+/* 就医冒险地图 - 冒险地图专用样式 */
+
+/* 冒险地图 SVG 样式 */
+#adventure-map {
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.3));
+}
+
+/* 地图路径 */
+.map-path {
+    stroke: var(--color-path);
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    fill: none;
+}
+
+.map-path.active {
+    stroke: var(--color-path-active);
+    stroke-width: 4;
+    filter: drop-shadow(0 0 8px var(--color-path-active));
+}
+
+.map-path.visited {
+    stroke: var(--color-node-visited);
+}
+
+/* 科室节点 */
+.dept-node {
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.dept-node:hover {
+    transform: scale(1.1);
+}
+
+.dept-node .node-circle {
+    fill: var(--color-node-default);
+    stroke: var(--color-bg-card);
+    stroke-width: 3;
+    transition: all 0.3s ease;
+}
+
+.dept-node.active .node-circle {
+    fill: var(--color-node-active);
+    stroke: var(--color-warning);
+    stroke-width: 4;
+    filter: drop-shadow(0 0 12px var(--color-node-active));
+}
+
+.dept-node.visited .node-circle {
+    fill: var(--color-node-visited);
+    stroke: var(--color-success);
+}
+
+.dept-node.current .node-circle {
+    fill: var(--color-primary);
+    stroke: var(--color-primary-light);
+}
+
+/* 节点标签 */
+.dept-node .node-label {
+    font-size: 12px;
+    fill: var(--color-text-primary);
+    text-anchor: middle;
+    dominant-baseline: middle;
+    font-weight: 500;
+    pointer-events: none;
+}
+
+.dept-node.active .node-label {
+    font-size: 14px;
+    font-weight: 700;
+    fill: var(--color-warning);
+}
+
+/* 节点图标 */
+.dept-node .node-icon {
+    font-size: 20px;
+    text-anchor: middle;
+    dominant-baseline: middle;
+    pointer-events: none;
+}
+
+/* 冒险进度条 */
+.adventure-progress {
+    width: 100%;
+    height: 8px;
+    background-color: var(--color-bg-elevated);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+    margin: var(--spacing-sm) 0;
+}
+
+.adventure-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--color-primary) 0%, var(--color-path-active) 50%, var(--color-success) 100%);
+    border-radius: var(--radius-full);
+    transition: width 0.5s ease;
+}
+
+/* 患者当前位置闪烁 */
+@keyframes pulse-glow {
+    0%, 100% {
+        filter: drop-shadow(0 0 4px var(--color-node-active));
+    }
+    50% {
+        filter: drop-shadow(0 0 16px var(--color-node-active)) drop-shadow(0 0 24px var(--color-warning));
+    }
+}
+
+.dept-node.current {
+    animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* 冒险起点和终点 */
+.adventure-start,
+.adventure-end {
+    font-size: 24px;
+    text-anchor: middle;
+    dominant-baseline: middle;
+}
+
+.adventure-start {
+    fill: var(--color-success);
+}
+
+.adventure-end {
+    fill: var(--color-warning);
+}
+
+/* 冒险路径上的装饰 */
+.path-decoration {
+    fill: var(--color-bg-elevated);
+    opacity: 0.6;
+}
+
+.path-decoration.treasure {
+    fill: var(--color-warning);
+    opacity: 0.8;
+}
+
+.path-decoration.challenge {
+    fill: var(--color-error);
+    opacity: 0.6;
+}
+
+/* 冒险地图图例 */
+.map-legend {
+    position: absolute;
+    bottom: var(--spacing-md);
+    right: var(--spacing-md);
+    background-color: var(--color-bg-card);
+    padding: var(--spacing-sm);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-xs);
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    margin-bottom: var(--spacing-xs);
+}
+
+.legend-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.legend-dot.default {
+    background-color: var(--color-node-default);
+}
+
+.legend-dot.active {
+    background-color: var(--color-node-active);
+}
+
+.legend-dot.visited {
+    background-color: var(--color-node-visited);
+}
+
+/* 冒险阶段标题 */
+.adventure-phase-title {
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    color: var(--color-primary-light);
+    text-align: center;
+    margin: var(--spacing-md) 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* 冒险故事卡片 */
+.adventure-story-card {
+    background-color: var(--color-bg-card);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    margin: var(--spacing-md);
+    border-left: 4px solid var(--color-primary);
+    box-shadow: var(--shadow-md);
+}
+
+.story-card-title {
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    color: var(--color-primary-light);
+    margin-bottom: var(--spacing-sm);
+}
+
+.story-card-content {
+    font-size: var(--font-size-md);
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+}
+
+/* 冒险成就徽章 */
+.achievement-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    padding: var(--spacing-xs) var(--spacing-sm);
+    background-color: var(--color-bg-elevated);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-xs);
+    color: var(--color-text-secondary);
+}
+
+.achievement-badge.earned {
+    background-color: var(--color-warning);
+    color: var(--color-bg-dark);
+}
+
+/* 冒险时间线 */
+.adventure-timeline {
+    position: relative;
+    padding-left: var(--spacing-lg);
+}
+
+.adventure-timeline::before {
+    content: '';
+    position: absolute;
+    left: 8px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background-color: var(--color-path);
+}
+
+.timeline-item {
+    position: relative;
+    padding-bottom: var(--spacing-md);
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -20px;
+    top: 4px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--color-node-default);
+}
+
+.timeline-item.active::before {
+    background-color: var(--color-primary);
+    box-shadow: 0 0 0 4px var(--color-primary-light);
+}
+
+.timeline-item.visited::before {
+    background-color: var(--color-success);
+}
+
+/* 冒险地图提示框 */
+.map-tooltip {
+    position: absolute;
+    background-color: var(--color-bg-card);
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-xs);
+    color: var(--color-text-primary);
+    box-shadow: var(--shadow-lg);
+    pointer-events: none;
+    z-index: 100;
+    max-width: 200px;
+}
+
+.map-tooltip::before {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-top: 8px solid var(--color-bg-card);
+}
+
+/* 冒险地图缩放控制 */
+.map-controls {
+    position: absolute;
+    bottom: var(--spacing-lg);
+    left: var(--spacing-md);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.map-control-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-md);
+    background-color: var(--color-bg-card);
+    border: none;
+    color: var(--color-text-primary);
+    font-size: var(--font-size-lg);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-md);
+    transition: all 0.2s ease;
+}
+
+.map-control-btn:hover {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.map-control-btn:active {
+    transform: scale(0.95);
+}

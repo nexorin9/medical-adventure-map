@@ -1,0 +1,61 @@
+{
+  "app": {
+    "title": "就醫冒險地圖",
+    "loading": "正在載入冒險地圖...",
+    "error": "遇到了一點麻煩..."
+  },
+  "map": {
+    "start": "起點",
+    "current": "目前位置",
+    "completed": "已完成",
+    "waiting": "等待中",
+    "arriving": "即將到達",
+    "departed": "已出發"
+  },
+  "wait": {
+    "position": "目前排隊號",
+    "ahead": "前方等待",
+    "people": "人",
+    "estimated": "預計等待",
+    "minutes": "分鐘",
+    "noWait": "無需等待",
+    "refreshing": "刷新中..."
+  },
+  "checkin": {
+    "button": "簽到",
+    "success": "簽到成功！",
+    "failed": "簽到失敗，請重試",
+    "alreadyCheckedIn": "您已簽到"
+  },
+  "checkout": {
+    "button": "簽退",
+    "success": "簽退成功！就醫愉快！",
+    "failed": "簽退失敗，請重試"
+  },
+  "story": {
+    "departing": "你踏上了就醫的冒險之旅，前方有未知等待著你...",
+    "waiting": "你在等待區休整，仔細研究著冒險地圖...",
+    "almostThere": "前方即將到達，注意查看地圖！",
+    "arrived": "你已到達目的地，冒險即將開始！",
+    "completed": "恭喜！本次就醫冒險已完成！"
+  },
+  "notification": {
+    "subscribe": "訂閱提醒",
+    "subscribed": "已訂閱，即將就醫時提醒您",
+    "unsubscribe": "取消訂閱",
+    "unsubscribed": "已取消訂閱",
+    "reminder": "即將到達！請準備就緒",
+    "notSupported": "您的瀏覽器不支援通知提醒"
+  },
+  "theme": {
+    "dark": "深色主題",
+    "light": "淺色主題",
+    "kids": "兒童主題"
+  },
+  "language": {
+    "switch": "切換語言",
+    "zhCN": "簡體中文",
+    "zhTW": "繁體中文",
+    "en": "English"
+  }
+}

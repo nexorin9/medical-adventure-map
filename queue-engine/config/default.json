@@ -1,0 +1,5 @@
+{
+  "avgMinutesPerPatient": 8,
+  "maxQueueSize": 100,
+  "priorityLevels": 3
+}

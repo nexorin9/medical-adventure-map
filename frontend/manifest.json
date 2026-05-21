@@ -1,0 +1,17 @@
+{
+    "name": "就医冒险地图",
+    "short_name": "冒险地图",
+    "description": "把患者就医过程中的等待焦虑转化为冒险地图可视化",
+    "start_url": "/frontend/index.html",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#0f172a",
+    "theme_color": "#6366f1",
+    "icons": [
+        {
+            "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+            "sizes": "192x192",
+            "type": "image/png"
+        }
+    ]
+}

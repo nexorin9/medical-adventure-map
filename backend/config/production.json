@@ -1,0 +1,7 @@
+{
+  "PORT": 8080,
+  "HOST": "0.0.0.0",
+  "DB_PATH": "../data/queue.db",
+  "QUEUE_AVG_MINUTES_PER_PATIENT": 10,
+  "FRONTEND_ORIGIN": "https://medical-adventure.example.com"
+}
